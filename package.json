@@ -1,0 +1,17 @@
+{
+  "name": "solana-trending-radar",
+  "private": true,
+  "version": "1.0.0",
+  "description": "solana trending radar: trending and top-moving solana tokens from coingecko data, swap on jupiter",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

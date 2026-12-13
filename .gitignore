@@ -1,0 +1,14 @@
+node_modules/
+.vercel/
+.env
+.env*
+shots/
+demo/
+
+# local dev leftovers
+dev.log
+radar.json
+gt1.json
+gt2.json
+gt3.json
+headers.txt
